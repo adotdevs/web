@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 
 const links = [
   ["/", "Dashboard"],
+  ["/settings", "Settings"],
   ["/campaigns", "Campaigns"],
   ["/accounts", "Accounts"],
   ["/logs", "Logs"],

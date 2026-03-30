@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
-};
+/** /api/* is handled by `app/api/[[...path]]/route.ts` (forwards Authorization & body to Express). */
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
